@@ -1,0 +1,17 @@
+﻿<ul class="navbar-nav">
+    @if (Context.Session.GetString("Logado") == "Sim")
+    {
+        <li class="nav-item">
+            <span class="nav-link text-dark">Olá, admin!</span>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link text-dark" asp-controller="Auth" asp-action="Logout">Sair</a>
+        </li>
+    }
+    else
+    {
+        <li class="nav-item">
+            <a class="nav-link text-dark" asp-controller="Auth" asp-action="Login">Login</a>
+        </li>
+    }
+</ul>

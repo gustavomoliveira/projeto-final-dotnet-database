@@ -1,0 +1,27 @@
+<h2>Cadastrar Reserva</h2>
+
+<form>
+    <label>Cliente ID:</label>
+    <input type="number" name="clienteId" required />
+    
+    <label>Pacote Turístico ID:</label>
+    <input type="number" name="pacoteId" required />
+    
+    <label>Data da Reserva:</label>
+    <input type="date" name="dataReserva" required />
+    
+    <button type="submit">Cadastrar</button>
+</form>
+
+@if (ViewData["Sucesso"] != null)
+{
+    <p><strong>@ViewData["Sucesso"]</strong></p>
+    <p>Cliente: @ViewData["ClienteId"]</p>
+    <p>Pacote: @ViewData["PacoteId"]</p>
+    <p>Data: @ViewData["DataReserva"]</p>
+}
+
+@if (ViewData["Erro"] != null)
+{
+    <p style="color: red;"><strong>@ViewData["Erro"]</strong></p>
+}

@@ -1,0 +1,47 @@
+<h2>Sistema de Notas</h2>
+
+@if (ViewData["Sucesso"] != null)
+{
+    <p style="color: green;"><strong>@ViewData["Sucesso"]</strong></p>
+}
+
+<h3>Criar Nova Nota</h3>
+<form>
+    <label>Título:</label>
+    <input type="text" name="titulo" required />
+    
+    <label>Conteúdo:</label>
+    <textarea name="conteudo" rows="5" required></textarea>
+    
+    <button type="submit">Salvar</button>
+</form>
+
+<hr />
+
+<h3>Notas Salvas</h3>
+@{
+    var arquivos = ViewData["Arquivos"] as List<string>;
+}
+
+@if (arquivos != null && arquivos.Count > 0)
+{
+    <ul>
+        @foreach (var arq in arquivos)
+        {
+            <li>
+                <a href="@Url.Action("ViewNotes", new { arquivo = arq })">@arq</a>
+            </li>
+        }
+    </ul>
+}
+else
+{
+    <p>Nenhuma nota disponível.</p>
+}
+
+@if (ViewData["Conteudo"] != null)
+{
+    <hr />
+    <h3>Conteúdo: @ViewData["ArquivoSelecionado"]</h3>
+    <pre>@ViewData["Conteudo"]</pre>
+}

@@ -1,0 +1,31 @@
+<h2>Cadastrar Pacote Turístico</h2>
+
+<form>
+    <label>Título:</label>
+    <input type="text" name="titulo" required />
+    
+    <label>Data de Início:</label>
+    <input type="date" name="dataInicio" required />
+    
+    <label>Capacidade Máxima:</label>
+    <input type="number" name="capacidade" required />
+    
+    <label>Preço:</label>
+    <input type="number" name="preco" step="0.01" required />
+    
+    <button type="submit">Cadastrar</button>
+</form>
+
+@if (ViewData["Sucesso"] != null)
+{
+    <p><strong>@ViewData["Sucesso"]</strong></p>
+    <p>Título: @ViewData["Titulo"]</p>
+    <p>Data: @ViewData["DataInicio"]</p>
+    <p>Capacidade: @ViewData["Capacidade"]</p>
+    <p>Preço: R$ @ViewData["Preco"]</p>
+}
+
+@if (ViewData["Erro"] != null)
+{
+    <p style="color: red;"><strong>@ViewData["Erro"]</strong></p>
+}

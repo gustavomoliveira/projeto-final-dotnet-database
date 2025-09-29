@@ -1,0 +1,16 @@
+<h2>Calculadora de Pacote Turístico</h2>
+
+<form>
+    <label>Número de Dias:</label>
+    <input type="number" name="numeroDias" />
+    <label>Valor da Diária:</label>
+    <input type="number" name="valorDiaria" step="0.01" />
+    <button type="submit">Calcular</button>
+</form>
+
+@if (ViewData["ValorTotal"] != null)
+{
+    <p>Número de Dias: @ViewData["NumeroDias"]</p>
+    <p>Valor da Diária: R$ @ViewData["ValorDiaria"]</p>
+    <p>Valor Total: R$ @ViewData["ValorTotal"]</p>
+}

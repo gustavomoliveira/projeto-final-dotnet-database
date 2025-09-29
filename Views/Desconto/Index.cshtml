@@ -1,0 +1,20 @@
+<h2>Calculadora de Desconto</h2>
+
+<form>
+    <label>Preço:</label>
+    <input type="number" name="preco" step="0.01" />
+    <button type="submit">Calcular</button>
+</form>
+
+@if (ViewData["PrecoOriginal"] != null)
+{
+    <p>Preço Original: R$ @ViewData["PrecoOriginal"]</p>
+    <p>Desconto: R$ @ViewData["ValorDesconto"]</p>
+    <p>Preço Final: R$ @ViewData["PrecoComDesconto"]</p>
+}
+
+<hr />
+
+<a href="@Url.Action("CalcularPacote", "Desconto")" class="btn btn-primary">
+    Calcular Valor do Pacote
+</a>

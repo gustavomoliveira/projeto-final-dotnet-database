@@ -1,0 +1,13 @@
+<h2>Sistema de Logs</h2>
+
+<form>
+    <label>Operação:</label>
+    <input type="text" name="operacao" placeholder="Criação de Reserva" />
+    <button type="submit">Registrar Log</button>
+</form>
+
+@if (ViewData["Mensagem"] != null)
+{
+    <p>@ViewData["Mensagem"]</p>
+    <p>Verifique o console da IDE para ver os 3 logs.</p>
+}

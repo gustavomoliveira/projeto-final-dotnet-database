@@ -1,0 +1,20 @@
+<h2>Login</h2>
+
+@if (ViewData["Erro"] != null)
+{
+    <p style="color: red;"><strong>@ViewData["Erro"]</strong></p>
+}
+
+<form method="post">
+    <label>Usuário:</label>
+    <input type="text" name="username" required />
+    <small>(use: admin)</small>
+    <br /><br />
+    
+    <label>Senha:</label>
+    <input type="password" name="password" required />
+    <small>(use: admin123)</small>
+    <br /><br />
+    
+    <button type="submit">Entrar</button>
+</form>

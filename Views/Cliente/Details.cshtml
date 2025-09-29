@@ -1,0 +1,24 @@
+<h2>Detalhes do Cliente</h2>
+
+@if (ViewData["Erro"] != null)
+{
+    <p style="color: red;"><strong>@ViewData["Erro"]</strong></p>
+}
+else
+{
+    <div style="border: 1px solid #ddd; padding: 15px; margin: 10px 0;">
+        <h3>Informações do Cliente</h3>
+        <p><strong>ID:</strong> @ViewData["ClienteId"]</p>
+        <p><strong>Nome:</strong> @ViewData["ClienteNome"]</p>
+        <p><strong>Email:</strong> @ViewData["ClienteEmail"]</p>
+    </div>
+}
+
+<hr />
+<p><strong>Como testar:</strong></p>
+<p>Acesse URLs como:</p>
+<ul>
+    <li>/Cliente/Details/1</li>
+    <li>/Cliente/Details/999 (não existe)</li>
+    <li>/Cliente/Details (sem ID)</li>
+</ul>

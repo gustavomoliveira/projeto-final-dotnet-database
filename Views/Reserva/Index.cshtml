@@ -1,0 +1,20 @@
+<h2>Teste de Capacidade de Reservas</h2>
+
+<form>
+    <label>Nome do Pacote:</label>
+    <input type="text" name="pacote" placeholder="Rio de Janeiro" />
+    
+    <label>Número de Reservas:</label>
+    <input type="number" name="reservas" />
+    
+    <label>Capacidade Máxima:</label>
+    <input type="number" name="capacidade" />
+    
+    <button type="submit">Verificar Capacidade</button>
+</form>
+
+@if (ViewData["Mensagem"] != null)
+{
+    <p>@ViewData["Mensagem"]</p>
+    <p><em>Se ultrapassou o limite, verifique o console da IDE!</em></p>
+}
